@@ -118,7 +118,7 @@ const observer = new IntersectionObserver((entries) => {
 // Observe elements for animation on scroll
 document.addEventListener('DOMContentLoaded', () => {
     const animatedElements = document.querySelectorAll(
-        '.skill-category, .achievement-card, .tool-card, .contact-item'
+        '.skill-category, .project-card, .work-card, .tool-card, .contact-item'
     );
 
     animatedElements.forEach(el => {

@@ -37,8 +37,16 @@ product. A few highlights:
   chaotic GitHub stars list into a searchable, LLM-classified knowledge base.
 - 💧 **[Watery](https://github.com/vins13pattar/watery)** — a gamified, offline-first hydration
   tracker built with Expo.
+- 💬 **[Exotel WhatsApp Reference](https://github.com/vins13pattar/Exotel-WhatsApp)** — a
+  dockerized reference implementation for WhatsApp Business APIs.
+- 🛡️ **[DPDPA Compliance Skill](https://github.com/vins13pattar/dpdpa-compliance)** — an
+  audit-and-remediate toolkit for India's data protection law.
+- 🎙️ **[AI Interview Coach](https://github.com/vins13pattar/ai-interview-coach)** — adaptive
+  interviews that follow up instead of reading a script.
+- 🌐 **[Prastuti](https://github.com/vins13pattar/prastuti)** — real-time multilingual captions
+  for talks and classrooms.
 
-The full write-up, with live demos, is on **[vinodspattar.in](https://vinodspattar.in)**.
+The full write-up is on **[vinodspattar.in](https://vinodspattar.in)**.
 
 ---
 

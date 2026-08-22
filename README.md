@@ -1,90 +1,74 @@
-# 👨‍💻 Principal Engineer | Full-Stack Architect | GenAI & AI Applications | Scalable Platforms & Engineering Leadership
+# 👨‍💻 Principal Engineer | Applied AI (LLM, RAG, Multi-Agent) + Mobile Platforms
 
-**📍 Bengaluru, India** | **📧 vins13pattar@gmail.com** | **📱 +91 77957 68096**
+**📍 Bengaluru, India** | **📧 vins13pattar@gmail.com** | **🌐 [vinodspattar.in](https://vinodspattar.in)**
 
 ---
 
 ## 🎯 Who I Am
 
-Principal Engineer with 10+ years architecting scalable systems and leading AI-powered product innovation. I bridge cutting-edge Generative AI research with production-ready platforms—translating complex technical challenges into elegant, business-driven solutions.
+Principal Engineer with 13+ years building secure, multi-tenant platforms — the last several spent
+shipping production iOS and Android apps with Expo and React Native alongside the web and cloud
+systems behind them.
 
-**Currently:** Driving AI-first architecture and engineering excellence at EldersIndia, where I lead technical strategy, mentor senior engineers, and build next-generation AI applications that deliver measurable business impact.
+**Currently:** Leading architecture and GenAI strategy across a four-product eldercare platform
+serving 3,000+ users at 99%+ uptime, with a flagship app live on the App Store since 2019. My focus
+has increasingly shifted toward applied AI — bounded multi-agent systems, retrieval-augmented
+generation, and the evaluation discipline that decides whether an AI system is trustworthy enough
+to ship.
 
 ---
 
-## 💼 What I Do
+## 🧪 Open Source
 
-**🧠 AI Architecture & Innovation**
-- Design and implement production LLM systems, RAG pipelines, and multi-agent workflows
-- Lead GenAI product initiatives from concept through deployment
-- Build intelligent automation frameworks using LangChain, LangGraph, and custom orchestration
-- Leverage AI-assisted coding tools (Claude, Codex, Cursor) to accelerate development cycles
-- Architect AI-powered applications with Claude, OpenAI, and open-source LLMs
+Most of what I learn ends up published as a reference architecture, a runnable lab, or a small
+product. A few highlights:
 
-**🏗️ Platform Engineering & Scale**
-- Own end-to-end system architecture for enterprise platforms
-- Establish engineering standards, design patterns, and best practices
-- Drive performance, reliability, and scalability across full-stack applications
-- Utilize AI coding assistants to enhance code quality and productivity
+- 📘 **[Principal AI Engineer Handbook](https://github.com/vins13pattar/principal-ai-engineer-handbook)** —
+  reference architectures, labs, and interview material for engineers building production AI
+  systems. ([read it](https://handbook.vinodspattar.in/))
+- 🛰️ **[TrackFlow](https://github.com/vins13pattar/trackflow-open-source)** — multi-tenant GPS
+  fleet tracking with hand-written protocol decoders, real-time maps, and Postgres row-level
+  tenant isolation.
+- 🏦 **[Bounded Agentic Banking Platform](https://github.com/vins13pattar/banking-support-chatbot)** —
+  a LangGraph multi-agent system where every side effect requires scoped human approval.
+- 🔎 **[Enterprise RAG Reference](https://github.com/vins13pattar/Enterprise-RAG)** — a
+  production-shaped RAG stack covering ingestion, retrieval, guardrails, and evaluation.
+- ⭐ **[gh-stars-organizer](https://github.com/vins13pattar/gh-stars-organizer)** — turns a
+  chaotic GitHub stars list into a searchable, LLM-classified knowledge base.
+- 💧 **[Watery](https://github.com/vins13pattar/watery)** — a gamified, offline-first hydration
+  tracker built with Expo.
 
-**👥 Technical Leadership & AI-First Development**
-- Mentor senior engineers on AI-assisted development workflows
-- Lead architecture reviews and strategic technology decisions
-- Champion AI-first development practices with modern coding tools
-- Shape long-term technical vision aligned with business goals
+The full write-up, with live demos, is on **[vinodspattar.in](https://vinodspattar.in)**.
 
 ---
 
 ## 🛠️ Core Expertise
 
-**Generative AI & Intelligent Systems**
-LangChain • LangGraph • RAG Architectures • AI Agents • Multi-step Reasoning • Prompt Engineering • Vector Databases • Embeddings • Fine-tuning • LLM Orchestration • n8n Workflow Automation • OpenAI APIs • Anthropic Claude • Hugging Face
+**Applied AI:** LangGraph • LangChain • Multi-Agent Systems • RAG • MCP • OpenAI • Anthropic •
+ChromaDB • Pinecone • LangSmith • Ragas
 
-**AI-Assisted Development & Coding**
-Claude Code • GitHub Copilot • Cursor AI • OpenAI Codex • AntiGravity • Opencode • AI-Powered IDEs • Prompt-Driven Development • AI Code Review & Refactoring
+**Mobile:** React Native • Expo • EAS Build/Submit • OTA Updates • Hermes • Reanimated •
+Gesture Handler
 
-**Full-Stack Engineering**
-React • React Native (Expo) • Node.js • Laravel • Python • Django • FastAPI • API Design • Real-time Systems • WebSockets
+**Full-Stack & Cloud:** React • Next.js • TypeScript • Node.js • Python • FastAPI • Laravel •
+PostgreSQL • AWS • Cloudflare • Docker
 
-**Platform & Cloud**
-AWS • System Architecture • Microservices • CI/CD • DevOps • Docker • Kubernetes • PostgreSQL • MySQL • MongoDB • Redis
-
-**Leadership**
-Technical Mentorship • Code Quality Standards • Design Reviews • Cross-functional Collaboration • Agile Practices
+**Leadership:** System Design • Distributed Systems • Technical Mentorship • Architecture Reviews
 
 ---
 
-## 🚀 Select Achievements
+## 🏆 Recognition
 
-✨ **AI Platform Architecture** — Designed enterprise-grade GenAI systems with LangChain/LangGraph, implementing RAG pipelines and intelligent agent workflows that transformed business operations
-
-🤖 **AI-Powered Development Excellence** — Pioneered AI-assisted coding workflows using Claude Code, Cursor, Codex, and other cutting-edge tools, achieving 10x productivity gains in complex system development
-
-⚡ **Intelligent Automation** — Built AI-driven workflow orchestration using n8n, integrating LLMs with internal systems to automate complex multi-step processes
-
-🏗️ **Scalable Product Platforms** — Architected and delivered full-stack web/mobile applications serving thousands of users with React, React Native, and Laravel
-
-🔐 **Secure Enterprise Systems** — Implemented robust authentication, authorization, and API-first architectures meeting enterprise security standards
-
-📊 **Data-Driven Solutions** — Developed real-time analytics, tracking systems, and performance optimization tools that enabled data-informed decision making
-
-🎓 **AI-Enhanced Learning** — Created intelligent knowledge platforms and AI-assisted educational tools leveraging GPT models and custom LLM integrations
+- **1st Place, AWS LLM League** (2025) — fine-tuning a model end-to-end and optimizing parameters
+  with Amazon SageMaker.
+- **Anthropic Model Context Protocol** certified.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm passionate about solving hard problems at the intersection of AI and scalable engineering. Whether you're exploring GenAI architecture, building AI agent systems, leveraging AI-assisted coding tools, or scaling platform infrastructure—I'd love to collaborate.
+Open to consulting, collaboration, and technical discussions on applied AI systems and mobile
+platform engineering.
 
-**Open to:**
-- AI Architecture & GenAI Systems Design
-- AI-Assisted Development Workflows & Best Practices
-- Technical Mentorship & Engineering Leadership
-- GenAI Product Innovation & Strategy
-- Speaking Opportunities & Tech Talks
-
----
-
-*Building the future with AI-powered development and intelligent systems* 🚀✨
-
-**Tools I Code With:** Claude Code • Cursor • GitHub Copilot • OpenAI Codex • AntiGravity • Opencode
+[Website](https://vinodspattar.in) · [LinkedIn](https://linkedin.com/in/vins13pattar) ·
+[GitHub](https://github.com/vins13pattar) · [Twitter/X](https://twitter.com/vins13pattar)
